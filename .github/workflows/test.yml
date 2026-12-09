@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # The project targets Java 17 (maven.compiler.target=17, JUnit Jupiter 6),
       # so the toolchain must be JDK 17.
