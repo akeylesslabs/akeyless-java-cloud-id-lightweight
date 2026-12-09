@@ -32,7 +32,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <junit.jupiter.version>6.0.1</junit.jupiter.version>
     <mockito.version>5.20.0</mockito.version>
-    <jackson.jr.version>2.20.1</jackson.jr.version>
+    <jackson.jr.version>2.23.0</jackson.jr.version>
   </properties>
 
   <dependencies>
